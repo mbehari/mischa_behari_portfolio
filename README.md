@@ -3,12 +3,13 @@
 **Management Information Systems student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/0d75a92d-b37b-4a32-a7a4-69adfb759833" />
+
 
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I study management information systems at the University of Delaware.
 
 ## My skills
 
