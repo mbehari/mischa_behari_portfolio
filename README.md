@@ -24,6 +24,7 @@ I study management information systems at the University of Delaware.
 | Presenting to a team | 4 |
 
 ## My projects
+- [My second project](projects/project-2.md)
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
