@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mischa Behari | Data Analyst Portfolio</title>
+  <style>
+    :root {
+      --navy: #1f3a4d;
+      --teal: #2f6f73;
+      --bg: #f6f8f9;
+      --card: #ffffff;
+      --text: #26323a;
+      --muted: #5c6b75;
+      --line: #dde4e8;
+      --tag: #e6f0f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { width: 100%; max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--teal));
+      color: #fff;
+      padding: 64px 0;
+    }
+    header .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 10px; }
+    .headline { font-size: 1.15rem; max-width: 500px; opacity: 0.92; }
+    .photo {
+      width: 180px;
+      height: 180px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid rgba(255, 255, 255, 0.85);
+    }
+
+    section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: none; }
+    h2 { color: var(--navy); font-size: 1.5rem; margin-bottom: 20px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card:last-child { margin-bottom: 0; }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+    }
+    h3 { font-size: 1.1rem; color: var(--navy); }
+    .date, .org { color: var(--muted); font-size: 0.95rem; }
+    ul { padding-left: 20px; margin-top: 10px; }
+    li { margin-bottom: 4px; }
+    .tools { margin-top: 10px; font-size: 0.92rem; color: var(--teal); font-weight: 600; }
+
+    h4 { color: var(--muted); font-size: 0.95rem; margin: 18px 0 8px; }
+    h4:first-of-type { margin-top: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .tags li {
+      background: var(--tag);
+      color: var(--navy);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .project {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--teal);
+      border-radius: 10px;
+      padding: 28px 24px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .project:hover, .project:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(31, 58, 77, 0.12);
+    }
+    .project span { color: var(--teal); font-size: 0.92rem; }
+
+    .button {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 26px;
+      border-radius: 6px;
+    }
+    .button:hover { background: var(--teal); }
+
+    footer { text-align: center; padding: 24px 0; color: var(--muted); font-size: 0.88rem; }
+
+    @media (max-width: 640px) {
+      header { padding: 44px 0; }
+      header .wrap { flex-direction: column-reverse; text-align: center; gap: 22px; }
+      h1 { font-size: 2rem; }
+      .photo { width: 150px; height: 150px; }
+      section { padding: 34px 0; }
+      .card { padding: 18px; }
+      .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div>
+        <h1>Mischa Behari</h1>
+        <p class="headline">Management Information Systems student with a Fintech minor, pursuing a data analyst role</p>
+      </div>
+      <img class="photo" src="https://github.com/user-attachments/assets/0d75a92d-b37b-4a32-a7a4-69adfb759833" alt="Photo of Mischa Behari">
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a Management Information Systems student at the University of Delaware with a minor in Fintech, expecting to graduate in May 2027. My internship experience includes automating exception reports with SQL and Python and analyzing mortgage portfolio data to assess default rates and risk segments. I also bring client management and communication skills from my work as a private tutor.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="card">
+        <div class="top">
+          <h3>Operations and Analytics Intern</h3>
+          <span class="date">July 2026 – Present</span>
+        </div>
+        <p class="org">MRS BPO · Marlton, NJ</p>
+        <ul>
+          <li>Developed and automated daily exception reports using SQL and Python to flag data anomalies.</li>
+          <li>Streamlined data auditing processes to reduce report generation time.</li>
+          <li>Collaborated with cross-functional teams to resolve flagged data discrepancies.</li>
+          <li>Analyzed systemic errors to present to senior management.</li>
+        </ul>
+        <p class="tools">Tools: Hex, Excel, Python, SQL</p>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Analytics Intern</h3>
+          <span class="date">Summer 2025</span>
+        </div>
+        <p class="org">BSI Financial Services, Irving, TX · Remote</p>
+        <ul>
+          <li>Extracted, cleaned and analyzed mortgage portfolio data to assess default rates and risk segments.</li>
+          <li>Identified underperforming originators, improving portfolio performance.</li>
+          <li>Created standardized performance reports for senior management.</li>
+        </ul>
+        <p class="tools">Tools: MySQL, Excel, Python, Sigma</p>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Private Tutor</h3>
+          <span class="date">September 2021 – Present</span>
+        </div>
+        <p class="org">Self-Employed</p>
+        <ul>
+          <li>Design and deliver lessons in math, science and critical thinking.</li>
+          <li>Develop individualized learning strategies, demonstrating strong client management and communication skills.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Biology Teaching Assistant</h3>
+          <span class="date">September 2022 – June 2023</span>
+        </div>
+        <p class="org">Avon Grove High School · West Grove, PA</p>
+        <ul>
+          <li>Assisted in instruction and maintained operational efficiency for Honors Biology.</li>
+          <li>Supported grading, record-keeping and lab management for 100+ students.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article class="card">
+        <div class="top">
+          <h3>University of Delaware</h3>
+          <span class="date">Expected May 2027</span>
+        </div>
+        <p class="org">Newark, DE</p>
+        <p>Bachelor of Science, Management Information Systems<br>Minor in Fintech · GPA: 3.975/4.0</p>
+        <ul>
+          <li>Treasurer, <em>The Review</em> (Student Newspaper)</li>
+          <li>Member, Delta Delta Delta</li>
+          <li>Honors: Dean’s List (2022–Present), National Rural Scholar (2022), Helen Corson Peace Award (2023), Excellence in Spanish Literature (2023)</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <h4>Technical</h4>
+      <ul class="tags">
+        <li>Excel (Advanced)</li>
+        <li>Access</li>
+        <li>PowerPoint</li>
+        <li>Tableau</li>
+        <li>Sigma</li>
+        <li>Python</li>
+        <li>MySQL</li>
+        <li>R</li>
+        <li>GitHub</li>
+      </ul>
+      <h4>Finance &amp; Analytics</h4>
+      <ul class="tags">
+        <li>Risk Management</li>
+        <li>Portfolio Analysis</li>
+        <li>Data Modeling</li>
+        <li>Financial Reporting</li>
+      </ul>
+      <h4>Languages</h4>
+      <ul class="tags">
+        <li>Spanish (Conversant)</li>
+        <li>Hindi (Native)</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <a class="project" href="projects/project-1.html">
+          <h3>My first project</h3>
+          <span>View project →</span>
+        </a>
+        <a class="project" href="projects/project-2.html">
+          <h3>My second project</h3>
+          <span>View project →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- Replace the address below with your own LinkedIn profile URL. Your résumé text did not include it. -->
+      <a class="button" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">Mischa Behari</div>
+  </footer>
+
+</body>
+</html>
